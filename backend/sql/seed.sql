@@ -1,0 +1,5 @@
+-- Dummy data: use the Node seed script so passwords are correctly hashed.
+-- From backend folder run:  npm run seed
+--
+-- That creates users: alice@example.com, bob@example.com, carol@example.com
+-- (password for all: password123), plus a sample group and expense.
